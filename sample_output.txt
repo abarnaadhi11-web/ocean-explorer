@@ -1,0 +1,36 @@
+================================
+	OCEAN EXPLORER
+ MARINE LIFE MONITORING SYSTEM
+================================
+
+--- Animal 1 ---
+Category: Marine Fish
+Animal Name: Clownfish
+Habitat: Coral Reef
+Status: Safe
+Action: Monitor Regularly
+
+--- Animal 2 ---
+Category: Marine Mammal
+Animal Name: Blue Whale
+Habitat: Open Ocean
+Status: Protected
+Action: Conservation Required
+
+--- Animal 3 ---
+Category: Marine Fish
+Animal Name: Seahorse
+Habitat: Sea Grass
+Status: Protected
+Action: Conservation Required
+
+--- Animal 4 ---
+Category: Marine Mammal
+Animal Name: Dolphin
+Habitat: Coastal Water
+Status: Safe
+Action: Monitor Regularly
+
+================================
+	END OF OCEAN EXPLORER
+================================
